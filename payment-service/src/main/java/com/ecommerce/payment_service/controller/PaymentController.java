@@ -30,9 +30,4 @@ public class PaymentController {
     ) {
         return service.getPayment(orderId);
     }
-    @GetMapping("/successful")
-public List<Payment> getSuccessfulPayments() {
-
-    return service.getSuccessfulPayments();
-}
 }
