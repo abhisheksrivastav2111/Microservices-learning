@@ -30,4 +30,8 @@ public class PaymentController {
     ) {
         return service.getPayment(orderId);
     }
+    @GetMapping("/health")
+    public String healthCheck() {
+        return "Payment Service is running";
+    }
 }
