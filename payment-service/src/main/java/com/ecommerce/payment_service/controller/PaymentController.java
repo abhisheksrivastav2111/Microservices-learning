@@ -6,7 +6,7 @@ import com.ecommerce.payment_service.service.PaymentService;
 
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
-
+import java.util.List;
 @RestController
 @RequestMapping("/api/payments")
 public class PaymentController {
@@ -29,9 +29,5 @@ public class PaymentController {
             @PathVariable("orderId") Long orderId
     ) {
         return service.getPayment(orderId);
-    }
-    @GetMapping("/health")
-    public String healthCheck() {
-        return "Payment Service is running";
     }
 }
