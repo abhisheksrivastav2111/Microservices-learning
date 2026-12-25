@@ -6,7 +6,7 @@ import com.ecommerce.payment_service.service.PaymentService;
 
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
-
+import java.util.List;
 @RestController
 @RequestMapping("/api/payments")
 public class PaymentController {
@@ -30,4 +30,9 @@ public class PaymentController {
     ) {
         return service.getPayment(orderId);
     }
+    @GetMapping("/successful")
+public List<Payment> getSuccessfulPayments() {
+
+    return service.getSuccessfulPayments();
+}
 }
