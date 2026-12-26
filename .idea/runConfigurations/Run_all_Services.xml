@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run-all-Services" type="CompoundRunConfigurationType">
+    <toRun name="API Gateway" type="Application" />
+    <toRun name="Discovery Server" type="Application" />
+    <toRun name="Inventory Service" type="Application" />
+    <toRun name="Order Service" type="Application" />
+    <toRun name="Payment Service" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>
