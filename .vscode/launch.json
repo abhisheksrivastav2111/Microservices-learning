@@ -1,0 +1,54 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+    "type": "java",
+    "name": "API Gateway",
+    "request": "launch",
+    "mainClass": "com.example.api_gateway.ApiGatewayApplication",
+    "projectName": "com.example-api-gateway"
+},
+        {
+    "type": "java",
+    "name": "Discovery Server",
+    "request": "launch",
+    "mainClass": "com.example.discovery_server.DiscoveryServerApplication",
+    "projectName": "com.example-discovery-server"
+},
+        {
+            "type": "java",
+            "name": "Inventory Service",
+            "request": "launch",
+            "mainClass": "com.ecommerce.inventory_service.InventoryServiceApplication",
+            "projectName": "inventory-service"
+        },
+        {
+            "type": "java",
+            "name": "Order Service",
+            "request": "launch",
+            "mainClass": "com.ecommerce.order_service.OrderServiceApplication",
+            "projectName": "order-service"
+        },
+        {
+            "type": "java",
+            "name": "Payment Service",
+            "request": "launch",
+            "mainClass": "com.ecommerce.payment_service.PaymentServiceApplication",
+            "projectName": "payment-service"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Run-all-Services",
+            "configurations": [
+                "API Gateway",
+                "Discovery Server",
+                "Inventory Service",
+                "Order Service",
+                "Payment Service"
+            ],
+            "stopAll": true
+        }
+    ]
+}
